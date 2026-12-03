@@ -1,0 +1,12 @@
+# Downloaded datasets. HARP ships zipped on purpose to keep its problems out of
+# plain-text web crawls (contamination); never commit or unzip them into the repo.
+data/raw/
+
+# Experiment outputs (generations, judge labels, archives)
+outputs/
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

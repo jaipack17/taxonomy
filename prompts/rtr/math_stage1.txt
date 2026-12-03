@@ -1,0 +1,5 @@
+Here are several solutions to the same question:
+<Insert Solutions String Here>
+Please analyze and determine how these solutions can be grouped based on the methods they use. Your classification criteria must remain strictly high-level. Place solutions in different categories only when their overarching strategies are completely distinct; differences limited to sub-steps or implementation details do not count as high-level distinctions.
+Before you begin grouping, clearly state the classification criteria you will follow. In your response, focus on explaining your reasoning and clearly state which solution indices should be grouped together.
+Note that if all solutions use entirely different approaches, each should be placed in its own distinct group. In your grouping, each solution should be assigned to exactly one of the groups. Make sure to carefully check the total number of solutions.
